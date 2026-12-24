@@ -52,6 +52,18 @@ On [Streamlit Community Cloud](https://share.streamlit.io), select this repo, se
 - The calculator parses expressions instead of using `eval`.
 - API keys stay on the server, and a password limits use of the free quotas.
 
+
+## Photos and Videos
+Initial Main UI:
+<img width="1093" height="577" alt="main" src="https://github.com/user-attachments/assets/d9e0d60a-8479-40f9-8e3f-dc38b6d0507e" />
+
+Agent Steps:
+<img width="1037" height="257" alt="agent_steps" src="https://github.com/user-attachments/assets/aba5e8b6-8da6-4656-bbb1-0e6985cb6bf5" />
+
+Runtime Video:
+https://github.com/user-attachments/assets/850525a4-51be-4a67-b040-278823d450cd
+
+
 ## Problems solved
 - Replaced the deprecated LangGraph `create_react_agent` with LangChain `create_agent`.
 - Moved from OpenAI to Gemini after a retired model and then no API credit.
