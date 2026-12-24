@@ -2,7 +2,7 @@
 
 An AI agent that searches the web, does arithmetic and analyses CSV files, with a chat interface.
 
-**[▶ Open the live demo](https://YOUR-APP-NAME.streamlit.app)** (password protected, contact me for access)
+**[▶ Open the live demo](https://agenticai-4rggwd2xrzc4cnbdba2jle.streamlit.app/)** (password protected, contact me for access)
 
 ## Features
 - Web search with sources (Tavily)
