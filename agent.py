@@ -1,7 +1,3 @@
-# Setup:
-#   pip install langchain langchain-google-genai langchain-tavily
-#   export GOOGLE_API_KEY=...   TAVILY_API_KEY=...
-#   python agent.py
 import ast
 import operator
 
