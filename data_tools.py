@@ -1,4 +1,4 @@
-#tools that let the agent analyse an uploaded CSV without running arbitrary code.
+"""Tools that let the agent analyse an uploaded CSV without running arbitrary code."""
 from typing import Literal
 
 from langchain.tools import tool
@@ -15,14 +15,14 @@ def make_data_tools(df, charts):
 
     @tool
     def describe_data() -> str:
-        #Show the uploaded CSV's size, column types, missing values and summary statistics.
+        """Show the uploaded CSV's size, column types, missing values and summary statistics."""
         return (f"Rows: {len(df)}\nTypes:\n{df.dtypes.to_string()}\n"
                 f"Missing:\n{df.isna().sum().to_string()}\n"
                 f"Summary:\n{df.describe(include='all').to_string()}")
 
     @tool
     def group_stats(group_by: str, value: str, stat: Stat) -> str:
-        #Calculate a statistic of the value column for each group in the uploaded CSV.
+        """Calculate a statistic of the value column for each group in the uploaded CSV."""
         try:
             return group(group_by, value, stat).head(50).to_string()
         except (ValueError, TypeError) as e:
@@ -30,7 +30,7 @@ def make_data_tools(df, charts):
 
     @tool
     def bar_chart(group_by: str, value: str, stat: Stat) -> str:
-        #Show the user a bar chart of a statistic for each group (first 30 groups).
+        """Show the user a bar chart of a statistic for each group (first 30 groups)."""
         try:
             charts.append(group(group_by, value, stat).head(30))
         except (ValueError, TypeError) as e:
